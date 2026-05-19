@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.10.7](https://github.com/swoofer/mcp-coordinator/compare/v0.10.6...v0.10.7) (2026-05-19)
+
+
+### Documentation
+
+* **promo:** visibility plan and 7 good-first-issue body templates ([31cb0a0](https://github.com/swoofer/mcp-coordinator/commit/31cb0a081d934af3ec3164eb9edbd5cdfa58dfdd))
+* **security:** refresh version table for v0.10.x and route reports via GitHub ([2715486](https://github.com/swoofer/mcp-coordinator/commit/2715486357210829b19fe8b7c4a67e952f33785a))
+
 ## [0.10.6](https://github.com/swoofer/mcp-coordinator/compare/v0.10.5...v0.10.6) (2026-05-19)
 
 Admin web UI for orgs + users. Operators no longer need raw SQL to manage
